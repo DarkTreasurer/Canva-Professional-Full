@@ -1,4 +1,4 @@
-# Canva Professional — Windows Creative Apps Guide (10 & 11)
+# Canva Pro — Windows Creative Apps Guide (10 & 11)
 
 Windows 10 & 11 · templates · creative apps.
 
